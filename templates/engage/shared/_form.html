@@ -43,6 +43,16 @@
             <p><a href="https://ubuntu.com/legal" target="_blank">記載頂いた情報はCanonicalの個人情報保護ポリシーに基づき管理いたします。</a>.</p>
           </li> <!-- All information provided will be handled in accordance with the Canonical privacy policy -->
         </ul>
+        {# These are honey pot fields to catch bots #}
+        <div class="u-off-screen">
+          <label class="website" for="website">Website:</label>
+          <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
+        </div>
+        <div class="u-off-screen">
+          <label class="name" for="name">Name:</label>
+          <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
+        </div>
+        {# End of honey pots #}
         <ul class="p-list u-no-margin--bottom">
           <li class="p-list__item">
             <button type="submit" class="u-no-margin--bottom p-button--positive">

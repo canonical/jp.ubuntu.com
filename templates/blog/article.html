@@ -116,6 +116,17 @@
               </p>
             </div>
 
+            {# These are honey pot fields to catch bots #}
+            <div class="u-off-screen">
+              <label class="website" for="website">Website:</label>
+              <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
+            </div>
+            <div class="u-off-screen">
+              <label class="name" for="name">Name:</label>
+              <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
+            </div>
+            {# End of honey pots #}
+
             <button type="submit" class="u-no-margin--bottom">送信</button>
             
             <input value="3659" name="formid" type="hidden">

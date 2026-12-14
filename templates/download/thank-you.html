@@ -87,6 +87,17 @@
           <small>お客様が購読登録を行われる場合、以下の条件に同意されたことになります。<a href="https://ubuntu.com/legal/data-privacy/newsletter">Canonicalのプライバシーに関するお知らせ</a><a href="https://ubuntu.com/legal/data-privacy">個人情報保護ポリシー</a></small>
         </p>
 
+        {# These are honey pot fields to catch bots #}
+        <div class="u-off-screen">
+          <label class="website" for="website">Website:</label>
+          <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
+        </div>
+        <div class="u-off-screen">
+          <label class="name" for="name">Name:</label>
+          <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
+        </div>
+        {# End of honey pots #}
+
         <div>
           <span class="p-card--content">
             <button type="submit" class="u-no-margin--bottom">送信</button>
