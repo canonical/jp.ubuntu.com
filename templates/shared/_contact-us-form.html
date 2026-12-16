@@ -9,7 +9,7 @@
 ) -%}
 {%- endcall %}
 
-<form action="https://ubuntu-com-17147.demos.haus/marketo/submit" method="post" onsubmit="getCustomFields()" id="mktoForm_2549">
+<form action="https://ubuntu.com/marketo/submit" method="post" onsubmit="getCustomFields()" id="mktoForm_2549">
   <section class="p-section">
     <div class="grid-row--50-50">
       <hr />
@@ -113,11 +113,11 @@
         </ul>
         <p>このフォームの送信によって、私は Canonical の<a href="https://canonical.com/legal/data-privacy" target="_blank">プライバシーについての通知とプライバシー</a>ポリシーを読み、同意したことを確認します。</p>
         {# These are honey pot fields to catch bots #}
-        <div class="u-off-screen">
+        <div class="u-off-screen" aria-hidden="true">
           <label class="website" for="website">Website:</label>
           <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
         </div>
-        <div class="u-off-screen">
+        <div class="u-off-screen" aria-hidden="true">
           <label class="name" for="name">Name:</label>
           <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
         </div>
