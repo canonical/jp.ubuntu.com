@@ -112,6 +112,16 @@
           </li>
         </ul>
         <p>このフォームの送信によって、私は Canonical の<a href="https://canonical.com/legal/data-privacy" target="_blank">プライバシーについての通知とプライバシー</a>ポリシーを読み、同意したことを確認します。</p>
+        {# These are honey pot fields to catch bots #}
+        <div class="u-off-screen" aria-hidden="true">
+          <label class="website" for="website">Website:</label>
+          <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
+        </div>
+        <div class="u-off-screen" aria-hidden="true">
+          <label class="name" for="name">Name:</label>
+          <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
+        </div>
+        {# End of honey pots #}
         <button type="submit" class="p-button" onclick="dataLayer.push({'event' : 'GAEvent', 'eventCategory' : 'Form', 'eventAction' : 'cloud contact-us', 'eventLabel' : 'generic-contact-us', 'eventValue' : undefined });">送信</button>
 
         <!-- hidden fields -->
